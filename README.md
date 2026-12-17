@@ -1,4 +1,4 @@
-# CDT Journal
+# CDTdataVis
 
 A personal trail journal app for my 2024 Continental Divide Trail thru-hike — ~3,000 miles from the Canadian border in Montana to the New Mexico/Mexico border. While hiking I kept a journal, tracked campsites, sent GPS messages home, and took a lot of photos. This app is my attempt to pull all of that together into one place.
 
